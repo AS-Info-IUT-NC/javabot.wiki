@@ -1,1 +1,0 @@
-Voir la Javadoc [ici](labo.dvp-web.fr/javabot/index).
