@@ -1,1 +1,1 @@
-Voir la Javadoc [ici](labo.dvp-web.fr/javabot/index).
+Voir la Javadoc [ici](https://labo.dvp-web.fr/javabot/index).
